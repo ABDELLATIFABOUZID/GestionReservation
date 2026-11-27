@@ -1,0 +1,8 @@
+COMPTES - Gestion des reservations de salles
+============================================
+
+Email                 | Mot de passe | Role
+----------------------|--------------|------
+admin@ecole.ma        | admin123     | ADMIN
+sara@ecole.ma         | sara123      | USER
+youssef@ecole.ma      | youssef123   | USER
